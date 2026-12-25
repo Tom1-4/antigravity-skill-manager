@@ -3,6 +3,8 @@
 一个用于 **Google Antigravity** 的轻量级本地 Skill 可视化管理插件（基于 MCP Apps）。  
 运行时零外部依赖，开箱即用，支持 Windows / macOS / Linux。
 
+![Skill 管理器界面截图](./assets/screenshot.png)
+
 ## 功能
 
 - **逐个开关**：通过切换用户 `SKILL.md` 顶部 YAML frontmatter 的 `disable-model-invocation: true` 实现启用/禁用（保留原文件与换行符，新对话或下一轮生效）。
