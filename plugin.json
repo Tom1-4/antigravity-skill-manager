@@ -1,0 +1,18 @@
+{
+  "name": "skill-manager",
+  "displayName": "Skill 管理器",
+  "version": "1.0.0",
+  "description": "可视化管理本地 Antigravity Skill：逐个一键启用/禁用（切换 disable-model-invocation）、去重识别符号链接、检测并清理失效链接、预览 SKILL.md。",
+  "author": {
+    "name": "Tom1-4",
+    "url": "https://github.com/Tom1-4"
+  },
+  "homepage": "https://github.com/Tom1-4/antigravity-skill-manager",
+  "repository": "https://github.com/Tom1-4/antigravity-skill-manager",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Skill 管理器",
+    "看看有哪些 Skill 处于启用状态",
+    "检查一下有没有失效的 Skill 链接"
+  ]
+}

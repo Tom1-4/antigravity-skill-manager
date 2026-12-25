@@ -1,0 +1,17 @@
+{
+  "name": "antigravity-skill-manager",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Visual Skill Manager plugin (MCP App) for Google Antigravity",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.7.5",
+    "esbuild": "^0.28.2"
+  }
+}
